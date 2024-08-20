@@ -85,5 +85,5 @@ function main() {
             // console.log("draw at " +x+ " " +y);
         }
     
-    context.putImageData(imagedata, 50, 50); // display the image in the context
+    context.putImageData(imagedata, 0, 0); // display the image in the context
 }
