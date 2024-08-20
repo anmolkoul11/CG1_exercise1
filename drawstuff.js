@@ -79,8 +79,8 @@ function main() {
  
     // Draw a rectangle with pixels
     var c = new Color(100,0,100,210); // the color at the pixel: black opaque
-    for (var x=50; x<300; x++) 
-        for (var y=50; y<300; y++) {
+    for (var x=400; x>150; x--) 
+        for (var y=50; y<x; y++) {
             drawPixel(imagedata,x,y,c);
             // console.log("draw at " +x+ " " +y);
         }
